@@ -1,1 +1,213 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480"><defs><linearGradient id="b"><stop stop-color="#070d17"/><stop offset="1" stop-color="#17435b"/></linearGradient><pattern id="g" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#94a3b8" stroke-opacity=".09"/></pattern></defs><rect width="1280" height="480" fill="url(#b)"/><rect width="1280" height="480" fill="url(#g)"/><rect x="64" y="86" width="5" height="260" rx="2" fill="#38bdf8"/><g font-family="system-ui,sans-serif"><text x="92" y="110" fill="#7dd3fc" font-size="19" letter-spacing="4">QUANTITATIVE ANALYTICS / BRASIL</text><text x="90" y="200" fill="#f1f5f9" font-size="64" font-weight="700">B3 Market</text><text x="90" y="272" fill="#f1f5f9" font-size="64" font-weight="700">Intelligence</text><text x="94" y="322" fill="#94a3b8" font-size="23">Data Science · Analytics · Assistente contextual</text><text x="94" y="410" fill="#94a3b8" font-size="17">V4.2 / PROJETO EDUCACIONAL INDEPENDENTE</text></g><g transform="translate(880 90) scale(2.7)"><rect x="32" y="72" width="36" height="34" rx="14" fill="#344d65"/><rect x="8" y="10" width="84" height="69" rx="27" fill="#344d65" stroke="#7891a6"/><rect x="16" y="20" width="68" height="48" rx="18" fill="#07111e"/><rect x="28" y="34" width="14" height="11" rx="5" fill="#7dd3fc"/><rect x="58" y="34" width="14" height="11" rx="5" fill="#7dd3fc"/><path d="M44 54 Q50 60 56 54" stroke="#7dd3fc" stroke-width="2" fill="none"/><circle cx="50" cy="89" r="8" fill="#081321" stroke="#38bdf8"/></g></svg>
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1280"
+     height="480"
+     viewBox="0 0 1280 480"
+     role="img"
+     aria-labelledby="title description">
+
+  <title id="title">B3 Market Intelligence</title>
+
+  <desc id="description">
+    Projeto acadêmico independente de Data Science,
+    Data Analytics e análise quantitativa.
+    Elementos financeiros meramente ilustrativos.
+  </desc>
+
+  <defs>
+
+    <linearGradient id="background"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070d17"/>
+      <stop offset="55%" stop-color="#102638"/>
+      <stop offset="100%" stop-color="#17435b"/>
+    </linearGradient>
+
+    <pattern id="grid"
+             width="48"
+             height="48"
+             patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48"
+            fill="none"
+            stroke="#94a3b8"
+            stroke-opacity=".09"/>
+    </pattern>
+
+    <linearGradient id="chartArea"
+                    x1="0%" y1="0%"
+                    x2="0%" y2="100%">
+      <stop offset="0%"
+            stop-color="#38bdf8"
+            stop-opacity=".23"/>
+      <stop offset="100%"
+            stop-color="#38bdf8"
+            stop-opacity="0"/>
+    </linearGradient>
+
+  </defs>
+
+  <!-- Background -->
+
+  <rect width="1280"
+        height="480"
+        fill="url(#background)"/>
+
+  <rect width="1280"
+        height="480"
+        fill="url(#grid)"/>
+
+  <!-- Visual identity -->
+
+  <rect x="64"
+        y="86"
+        width="5"
+        height="260"
+        rx="2"
+        fill="#38bdf8"/>
+
+  <!-- Decorative financial chart -->
+
+  <g>
+
+    <path d="M750 340
+             L800 290
+             L850 310
+             L900 220
+             L950 255
+             L1000 170
+             L1050 210
+             L1100 120
+             L1150 150
+             L1210 70
+             L1210 400
+             L750 400 Z"
+          fill="url(#chartArea)"/>
+
+    <path d="M750 340
+             L800 290
+             L850 310
+             L900 220
+             L950 255
+             L1000 170
+             L1050 210
+             L1100 120
+             L1150 150
+             L1210 70"
+          fill="none"
+          stroke="#38bdf8"
+          stroke-width="3"
+          stroke-linecap="round"
+          stroke-linejoin="round"/>
+
+  </g>
+
+  <!-- Decorative candlesticks -->
+
+  <g stroke-width="2" opacity=".85">
+
+    <g stroke="#2dd4bf" fill="#2dd4bf">
+      <path d="M750 305V375"/>
+      <rect x="738" y="320" width="24" height="35" rx="2"/>
+
+      <path d="M800 255V325"/>
+      <rect x="788" y="270" width="24" height="35" rx="2"/>
+
+      <path d="M900 185V255"/>
+      <rect x="888" y="200" width="24" height="35" rx="2"/>
+
+      <path d="M1000 135V205"/>
+      <rect x="988" y="150" width="24" height="35" rx="2"/>
+
+      <path d="M1100 85V155"/>
+      <rect x="1088" y="100" width="24" height="35" rx="2"/>
+
+      <path d="M1210 40V110"/>
+      <rect x="1198" y="55" width="24" height="35" rx="2"/>
+    </g>
+
+    <g stroke="#f87171" fill="#f87171">
+      <path d="M850 275V345"/>
+      <rect x="838" y="290" width="24" height="35" rx="2"/>
+
+      <path d="M950 220V290"/>
+      <rect x="938" y="235" width="24" height="35" rx="2"/>
+
+      <path d="M1050 175V245"/>
+      <rect x="1038" y="190" width="24" height="35" rx="2"/>
+
+      <path d="M1150 115V185"/>
+      <rect x="1138" y="130" width="24" height="35" rx="2"/>
+    </g>
+
+  </g>
+
+  <!-- Typography -->
+
+  <g font-family="system-ui, Arial, sans-serif">
+
+    <text x="92"
+          y="110"
+          fill="#7dd3fc"
+          font-size="19"
+          letter-spacing="4">
+      QUANTITATIVE ANALYTICS / BRASIL
+    </text>
+
+    <text x="90"
+          y="200"
+          fill="#f1f5f9"
+          font-size="64"
+          font-weight="700">
+      B3 Market
+    </text>
+
+    <text x="90"
+          y="272"
+          fill="#f1f5f9"
+          font-size="64"
+          font-weight="700">
+      Intelligence
+    </text>
+
+    <text x="94"
+          y="322"
+          fill="#94a3b8"
+          font-size="23">
+      Data Science · Analytics · Engineering
+    </text>
+
+    <line x1="94"
+          y1="355"
+          x2="650"
+          y2="355"
+          stroke="#334155"
+          stroke-width="1"/>
+
+    <text x="94"
+          y="390"
+          fill="#38bdf8"
+          font-size="17"
+          letter-spacing="2">
+      V4.2.2 / PROJETO ACADÊMICO INDEPENDENTE
+    </text>
+
+    <text x="94"
+          y="427"
+          fill="#94a3b8"
+          font-size="19">
+      Hewerson Francelino · Estudante de Data Science | Alura
+    </text>
+
+    <text x="1210"
+          y="427"
+          fill="#94a3b8"
+          font-size="12"
+          text-anchor="end"
+          letter-spacing="2">
+      GRÁFICO ILUSTRATIVO
+    </text>
+
+  </g>
+
+</svg>
