@@ -1,0 +1,7 @@
+*.ZIP
+*.zip
+*.TXT
+*.txt
+dashboard_data.json
+__pycache__/
+index.local.html
